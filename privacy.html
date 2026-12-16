@@ -65,7 +65,7 @@
   </div>
 </header>
 <main class="prose">
-  <p class="updated"><strong>Last updated:</strong> July 22, 2026</p>
+  <p class="updated"><strong>Last updated:</strong> December 17, 2026</p>
 
   <p>CopydoWell is provided by Metalix ("we", "us", "our") as two related products: a Google Sheets add-on and a companion Chrome extension. This policy covers both — sections are marked where they apply to only one.</p>
 
@@ -101,10 +101,16 @@
     <li><strong>alarms</strong> — to run your scheduled triggers at the times you set.</li>
     <li><strong>notifications</strong> — to alert you if a scheduled trigger fails.</li>
     <li>Read-only access to the active tab's URL on <code>docs.google.com</code> — only to detect which spreadsheet is open, so the destination is set automatically.</li>
+    <li><strong>Optional: access to <code>live.dodopayments.com</code></strong> — requested only if you click <em>Activate</em> to add a CopydoWell Pro license key, and used only to check that key (see below).</li>
   </ul>
+  <p>The extension also reads a small public settings file, <code>https://copydowell.metalix.in/config.json</code>, which tells it whether the Pro plan is on and where the checkout pages are. Nothing about you or your spreadsheets is sent with that request.</p>
+
+  <h3>CopydoWell Pro (paid plan) and license keys</h3>
+  <p>CopydoWell Pro is sold through <a href="https://dodopayments.com" target="_blank" rel="noopener">Dodo Payments</a>, which acts as the merchant of record: it runs the checkout, takes the payment (card, UPI or RuPay), handles tax and invoices, and emails you a license key. Your card or UPI details go directly to Dodo Payments and its payment partners — Metalix never receives or stores them. Dodo Payments shares with us the order details we need for billing and support (such as your name, email address, country, plan and payment status). See <a href="https://dodopayments.com/privacy-policy" target="_blank" rel="noopener">Dodo Payments' privacy policy</a>.</p>
+  <p>When you activate a key in the extension, the extension sends <strong>only the license key and a randomly generated activation ID</strong> to Dodo Payments' license server, and re-checks it about once a day. It never sends spreadsheet contents, spreadsheet names or IDs, your Google account details, or any other Google user data to Dodo Payments or to Metalix. The key and its status are stored in the extension's local storage on your device; you can remove them at any time with <em>Remove key from this browser</em>.</p>
 
   <h3>Donations</h3>
-  <p>The Chrome extension is free. If you choose to make a voluntary donation, it is processed by <a href="https://razorpay.com" target="_blank" rel="noopener">Razorpay</a>, a third-party payment processor. Your payment details (card number, UPI ID, billing information, etc.) are handled directly by Razorpay — CopydoWell and Metalix never receive, see, or store your payment card information. See <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Razorpay's privacy policy</a> for how they handle payment data.</p>
+  <p>The Chrome extension has a free plan. If you choose to make a voluntary donation, it is processed by <a href="https://razorpay.com" target="_blank" rel="noopener">Razorpay</a>, a third-party payment processor. Your payment details (card number, UPI ID, billing information, etc.) are handled directly by Razorpay — CopydoWell and Metalix never receive, see, or store your payment card information. See <a href="https://razorpay.com/privacy/" target="_blank" rel="noopener">Razorpay's privacy policy</a> for how they handle payment data.</p>
 
   <h2>Website analytics</h2>
   <p>This informational website (<code>copydowell.metalix.in</code>) uses <strong>Google Analytics 4</strong> to understand aggregate, anonymous visitor traffic — such as page views, approximate region, and referral source — so we can improve the site. Google Analytics sets cookies and processes this data on our behalf; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. We do not use this data for advertising or to identify individual visitors. Analytics cookies are <strong>disabled by default</strong> and are only enabled if you click "Accept" on our cookie banner (Google Consent Mode); you can decline, and your choice is remembered.</p>
@@ -114,7 +120,7 @@
   <p>CopydoWell accesses Google user data (your spreadsheet contents) only through Google's official APIs, under your own OAuth authorization. The mechanisms protecting that data:</p>
   <ul>
     <li><strong>No server-side storage or processing.</strong> We operate no backend server. Spreadsheet data is processed only inside Google's own infrastructure (Apps Script, Sheets API) and, for the Chrome extension, in memory in your local browser session. Google user data is never transmitted to, stored on, or logged by any system we control.</li>
-    <li><strong>Encryption in transit.</strong> All communication with Google APIs uses HTTPS/TLS encryption end-to-end. There is no non-Google network destination in either product.</li>
+    <li><strong>Encryption in transit.</strong> All communication with Google APIs uses HTTPS/TLS encryption end-to-end. The only non-Google requests the extension makes are reading the public settings file on copydowell.metalix.in and, for Pro users only, checking the license key with Dodo Payments — neither carries any Google user data.</li>
     <li><strong>Encryption and security at rest.</strong> The only data at rest is your own configuration: add-on automation settings are stored in Apps Script Document Properties inside Google's infrastructure (protected by Google's <a href="https://cloud.google.com/security/encryption/default-encryption" target="_blank" rel="noopener">encryption at rest</a>); extension trigger settings are stored in Chrome's extension storage on your own device, protected by your operating system's user account. Neither store contains your spreadsheet contents — only the settings you configured (source/destination references, filters, schedules).</li>
     <li><strong>OAuth tokens are handled by Google.</strong> We never see, store, or transmit your Google password. Access tokens are issued, stored, and refreshed by Google's own Apps Script runtime (add-on) or Chrome's identity API (extension) — never by code or systems we operate.</li>
     <li><strong>Least-privilege scopes.</strong> Each product requests only the narrowest scopes needed for its user-facing features — the extension requests only the Google Sheets scope, with no Gmail or Drive access at all.</li>
@@ -126,7 +132,7 @@
   <h2>What we do not do (in the products)</h2>
   <ul>
     <li>We do not operate any backend server that receives, stores, or logs your spreadsheet or email data.</li>
-    <li>We do not sell, rent, or share your data with third parties, beyond the payment processing described above.</li>
+    <li>We do not sell, rent, or share your data with third parties, beyond the payment processing described above. Google user data is never shared with anyone, including our payment provider.</li>
     <li>We do not use your data for advertising or profiling.</li>
     <li>We do not access spreadsheets you have not explicitly opened the product in or provided a link/ID for.</li>
   </ul>

@@ -673,3 +673,14 @@ footer a:hover { color: #fff; text-decoration: underline; }
 @media (prefers-reduced-motion: reduce) {
   .video-facade img, .video-facade:hover img { transition: none; transform: none; }
 }
+
+/* Pricing (CopydoWell Pro) */
+.pricing-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 16px 0; }
+.price-card { border: 1px solid #DEE1E6; border-radius: 14px; padding: 20px; background: #fff; }
+.price-card.featured { border: 2px solid #F96B06; box-shadow: 0 8px 24px rgba(249,107,6,.12); }
+.price-card h4 { margin: 0 0 4px; font-size: 18px; }
+.price-card .price { font-size: 32px; font-weight: 700; margin: 4px 0; }
+.price-card .price span { font-size: 15px; font-weight: 500; color: #5B6370; }
+.price-card .price-alt { margin: 0 0 10px; color: #B2470A; font-weight: 600; font-size: 14px; }
+.price-card ul { padding-left: 18px; margin: 10px 0 14px; }
+.price-card .hint-small { font-size: 13px; color: #5B6370; margin: 0; }

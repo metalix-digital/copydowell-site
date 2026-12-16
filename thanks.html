@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thank you — CopydoWell Pro</title>
+<link rel="icon" type="image/png" href="/images/copydowell-mark.png">
+<link rel="stylesheet" href="style.css">
+<!-- No analytics on this page on purpose: the URL can contain your license key. -->
+<style>
+  .thanks { max-width: 620px; margin: 48px auto; padding: 0 20px; }
+  .keybox { display: flex; gap: 8px; margin: 14px 0; }
+  .keybox code { flex: 1; padding: 12px; border: 1px solid #DEE1E6; border-radius: 10px; background: #FAFAFA; font-size: 15px; word-break: break-all; }
+  .keybox button { border: 0; border-radius: 10px; padding: 0 16px; background: #F96B06; color: #1F242E; font-weight: 700; cursor: pointer; }
+  ol li { margin: 6px 0; }
+</style>
+</head>
+<body>
+<main class="thanks">
+  <h1>Thank you for getting CopydoWell Pro!</h1>
+  <div id="withKey" style="display:none;">
+    <p>Here is your license key. It's also in your purchase email.</p>
+    <div class="keybox"><code id="licenseKey"></code><button id="copyBtn" type="button">Copy</button></div>
+  </div>
+  <p id="noKey">Your license key has been emailed to you. If it hasn't arrived within a few minutes, check spam or write to <a href="mailto:support@metalix.in">support@metalix.in</a>.</p>
+  <h2>Turn on Pro</h2>
+  <ol>
+    <li>Open any Google Sheet and click the CopydoWell icon to open the side panel.</li>
+    <li>Click the <strong>Free</strong> badge at the top right (or scroll to <strong>CopydoWell Pro</strong>).</li>
+    <li>Paste the key, click <strong>Activate</strong>, and choose <strong>Allow</strong> when Chrome asks — that only lets CopydoWell check the key.</li>
+  </ol>
+  <p>Questions or a refund within 7 days: <a href="mailto:support@metalix.in">support@metalix.in</a>. <a href="/">Back to CopydoWell</a></p>
+</main>
+<script>
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var key = (params.get('license_key') || '').split(',')[0];
+    // Remove the key from the address bar so it isn't kept in history or shared by accident.
+    if (location.search) history.replaceState(null, '', location.pathname);
+    if (!key) return;
+    document.getElementById('licenseKey').textContent = key;
+    document.getElementById('withKey').style.display = 'block';
+    document.getElementById('noKey').style.display = 'none';
+    document.getElementById('copyBtn').addEventListener('click', function () {
+      navigator.clipboard.writeText(key).then(function () { document.getElementById('copyBtn').textContent = 'Copied'; });
+    });
+  })();
+</script>
+</body>
+</html>
