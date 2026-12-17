@@ -1,5 +1,5 @@
 {
-  "mode": "paid",
+  "mode": "free",
   "checkoutLifetime": "https://test.checkout.dodopayments.com/buy/pdt_0NuIQthUQyZy1X8Mc7kVH?quantity=1&redirect_url=https%3A%2F%2Fcopydowell.metalix.in%2Fthanks.html",
   "licenseApiBase": "https://test.dodopayments.com",
   "usageApi": "https://copydowell-usage.spring-meadow-2c26.workers.dev"

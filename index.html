@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="70TReP7LEDmVK07uVpl-QkX1BPx90Kh8vxIyjCfvIZ0" />
 <title>CopydoWell — Copy, Sort & Sync Data Between Google Sheets</title>
-<meta name="description" content="CopydoWell is a free Google Sheets add-on and Chrome extension that copies, sorts, filters, and syncs data between spreadsheets — manually or on a schedule.">
+<meta name="description" content="CopydoWell is a Google Sheets add-on and Chrome extension (free plan, optional Pro) that copies, sorts, filters, and syncs data between spreadsheets — manually or on a schedule.">
 <link rel="canonical" href="https://copydowell.metalix.in/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CopydoWell — Copy, Sort & Sync Data Between Google Sheets">
-<meta property="og:description" content="A free Google Sheets add-on and Chrome extension that copies, sorts, filters, and syncs data between spreadsheets, manually or on a schedule.">
+<meta property="og:description" content="A Google Sheets add-on and Chrome extension (free plan, optional Pro) that copies, sorts, filters, and syncs data between spreadsheets, manually or on a schedule.">
 <meta property="og:url" content="https://copydowell.metalix.in/">
 <meta property="og:image" content="https://copydowell.metalix.in/images/marquee-1400x560.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -106,10 +106,10 @@
         <h1>Copy, sort, filter and sync data between Google Sheets</h1>
         <p class="lede">CopydoWell moves data between spreadsheets without formulas, IMPORTRANGE, or manual copy-paste — as a Google Sheets add-on or a Chrome side panel.</p>
         <div class="hero-actions">
-          <a class="cta" href="https://chromewebstore.google.com/detail/copydowell-%e2%80%94-copy-google/fgkggcanaogpklaloeeofbmgglbmghhf" target="_blank" rel="noopener" data-ga-event="add_to_chrome" data-ga-label="hero">Add to Chrome — it's free</a>
+          <a class="cta" href="https://chromewebstore.google.com/detail/copydowell-%e2%80%94-copy-google/fgkggcanaogpklaloeeofbmgglbmghhf" target="_blank" rel="noopener" data-ga-event="add_to_chrome" data-ga-label="hero">Add to Chrome — free plan</a>
           <a class="cta ghost" href="#screenshots" data-ga-event="demo_click" data-ga-label="hero">Watch the demo</a>
         </div>
-        <p class="trust">Free · Works in any Google Sheet · Your data stays inside your own Google account</p>
+        <p class="trust">Free plan · Works in any Google Sheet · Your data stays inside your own Google account</p>
       </div>
       <div>
         <img class="marquee-banner" src="images/marquee-1400x560.png" alt="CopydoWell — copy, sort, filter, and sync data between Google Sheets" width="1400" height="560">
@@ -174,7 +174,7 @@
         </tr>
       </thead>
       <tbody>
-        <tr><th scope="row">Price</th><td>Free</td><td>Free</td></tr>
+        <tr><th scope="row">Price</th><td>Free</td><td>Free plan · Pro $10 one-time</td></tr>
         <tr><th scope="row">Where it opens</th><td>Extensions menu, inside Sheets</td><td>Side panel, next to any Sheet</td></tr>
         <tr><th scope="row">Scheduled runs</th><td class="yes">Yes — one saved job per spreadsheet</td><td class="yes">Yes — multiple named triggers</td></tr>
         <tr><th scope="row">Runs when the source sheet is edited</th><td class="yes">Yes</td><td class="no">No</td></tr>
@@ -267,10 +267,42 @@
   </ul>
   <p>Unlike the add-on, the extension can't react to edits or form submissions directly (a browser extension has no way to be notified the instant a Sheet changes) — only scheduled runs are supported. A trigger only runs while Chrome is open and you remain signed in; if a run fails, you'll get a Chrome notification.</p>
 
-  <h3>Pricing</h3>
-  <div class="callout">
-    <p>The Chrome extension is <strong>free</strong> — every feature, including scheduled automation, with no purchase required. If it saves you time, donations are welcome and help keep the project running: <a href="donate.html" data-ga-event="donate_click" data-ga-label="pricing">support CopydoWell</a>. See the <a href="terms.html">Terms of Service</a> for details.</p>
+  <h3 id="pro-features">CopydoWell Pro features</h3>
+  <ul>
+    <li><strong>Update rows by key</strong> — pick a unique column such as Order ID or Email. Rows that already exist in the destination are updated in place, new ones are added at the bottom, nothing is duplicated, and extra columns you added in the destination (notes, status) are left alone.</li>
+    <li><strong>Remove duplicates</strong> — keep only the first row for each value of a chosen column.</li>
+    <li><strong>Combine multiple sources</strong> — pull several spreadsheets or tabs into one destination in a single trigger, matched by header name, with an optional "Source" column.</li>
+    <li><strong>Clean-up rules</strong> — trim stray spaces, change text case, rename columns in the destination, and stamp each run with a "Synced at" column.</li>
+    <li><strong>Unlimited copies and triggers</strong>, running every few minutes or every few hours. The free plan includes 10 copies to try everything.</li>
+  </ul>
+
+  <h3 id="pricing">Pricing</h3>
+  <div class="pricing-grid">
+    <div class="price-card">
+      <h4>Free</h4>
+      <p class="price">$0</p>
+      <ul>
+        <li>10 copies in total — manual or scheduled</li>
+        <li>Every feature included</li>
+        <li>Triggers, update by key, duplicates, combine sources</li>
+        <li>No card needed</li>
+      </ul>
+      <a class="cta inline" href="https://chromewebstore.google.com/detail/copydowell-%e2%80%94-copy-google/fgkggcanaogpklaloeeofbmgglbmghhf" target="_blank" rel="noopener" data-ga-event="add_to_chrome" data-ga-label="pricing_free">Add to Chrome</a>
+    </div>
+    <div class="price-card featured">
+      <h4>Pro</h4>
+      <p class="price">$10<span> one-time</span></p>
+      <p class="price-alt">Pay once, keep it — no subscription</p>
+      <ul>
+        <li>Unlimited copies</li>
+        <li>Unlimited triggers, every few minutes or hours</li>
+        <li>Every feature, forever</li>
+        <li>Works on up to 3 browsers</li>
+      </ul>
+      <p class="hint-small">Upgrade from the CopydoWell side panel. Pay by card, UPI or RuPay. 7-day refund.</p>
+    </div>
   </div>
+  <p>Already using triggers? You keep full access for 60 days after Pro launches. Donations are still welcome: <a href="donate.html" data-ga-event="donate_click" data-ga-label="pricing">support CopydoWell</a>. See the <a href="terms.html">Terms of Service</a> for details.</p>
 
   <h2 id="support">Support</h2>
   <p>Questions or issues, for either product: <a href="mailto:support@metalix.in">support@metalix.in</a></p>
